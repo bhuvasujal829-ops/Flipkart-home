@@ -1,0 +1,294 @@
+body {
+    margin: 0px;
+}
+
+/*this is first hrader */
+.header {
+    width: 100%;
+    background-color: #2874f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;/
+}
+
+
+
+
+.header .left-container {
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header .left-container .logo {
+    height: 70px;
+    width: 180px;
+    
+}
+
+.header .left-container .searchBox {
+    width: 400px;
+    height: 50px;
+}
+
+.header .right-container {
+    display: flex;
+    gap: 10px;
+    margin-right: 60px;
+
+
+}
+
+/*this is first product details*/
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    border-bottom: 1px solid black;
+    padding: 10px;
+
+}
+
+.categories .cat-box .cat-img {
+    height: 130px;
+    width: 120px;
+
+
+}
+
+.categories .cat-box .cat-titel {
+    color: black;
+    font-size: 15px;
+
+
+}
+
+/*this is first deals container*/
+
+.deals-container {
+    overflow-x: hidden;
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    width: 100%;
+    padding-inline: 10px;
+}
+
+.header-contain {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.deals-parent {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    margin-top: 25px;
+    max-height: 476px;
+    overflow: hidden;
+
+}
+
+.Deals-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid gray;
+    max-width: 80%;
+}
+
+.Deals-header {
+    display: flex;
+}
+
+.Deals {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+
+.Deals .Deal-box .Deals-img{
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+.Deals .Deal-box .Deal-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals .Deal-box .Discount {
+    color: green;
+    font-size: 10px;
+    text-align: center;
+}
+
+.Deals .Deal-box .Descprition {
+    color: gray;
+    font-size: 15px;
+    text-align: center;
+}
+
+.Deals-sidebox {
+    height: 100%;
+}
+
+.Section2 {
+    margin-top: 20px;
+}
+
+.Deals2 {
+    display: flex;
+    gap: 20px;
+    border: 1px solid gray;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.Deals2 .Deal-box2 .Harmonium-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Flute-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Guitar-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .MusicPad-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Banjo-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Bag-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Laptop-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .DoveSoap-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Camera-img {
+    height: 180px;
+    width: 160px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.Deals2 .Deal-box2 .Harmonium-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Flute-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Guitar-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .MusicPad-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Banjo-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Bag-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Laptop-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .DoveSoap-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Camera-title {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Discount-2 {
+    color: green;
+    font-size: 10px;
+    text-align: center;
+}
+
+.Deals2 .Deal-box2 .Descprition-2 {
+    color: gray;
+    font-size: 15px;
+    text-align: center;
+}
+
+  
